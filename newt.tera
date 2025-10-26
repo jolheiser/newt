@@ -1,0 +1,30 @@
+---
+whiskers:
+    version: 2.5.1
+    matrix:
+        - flavor
+    filename: "themes/{{flavor.identifier}}.ini"
+    hex_format: "#{{r}}{{g}}{{b}}"
+---
+{%- set c = flavor.colors -%}
+root={{c.text.hex}},{{c.base.hex}}
+border={{c.pink.hex}},{{c.mantle.hex}}
+window={{c.mantle.hex}},{{c.mantle.hex}}
+shadow={{c.crust.hex}},{{c.crust.hex}}
+title={{c.mauve.hex}},{{c.mantle.hex}}
+button={{c.mantle.hex}},{{c.mauve.hex}}
+button_active={{c.mantle.hex}},{{c.yellow.hex}}
+actbutton={{c.yellow.hex}},{{c.mantle.hex}}
+compactbutton={{c.yellow.hex}},{{c.mantle.hex}}
+checkbox={{c.red.hex}},{{c.mantle.hex}}
+actcheckbox={{c.mantle.hex}},{{c.red.hex}}
+entry={{c.green.hex}},{{c.mantle.hex}}
+disentry={{c.mantle.hex}},{{c.mantle.hex}}
+textbox={{c.green.hex}},{{c.mantle.hex}}
+acttextbox={{c.mauve.hex}},{{c.mantle.hex}}
+label={{c.blue.hex}},{{c.mantle.hex}}
+listbox={{c.green.hex}},{{c.mantle.hex}}
+actlistbox={{c.mauve.hex}},{{c.mantle.hex}}
+sellistbox={{c.red.hex}},{{c.mantle.hex}}
+actsellistbox={{c.mantle.hex}},{{c.yellow.hex}}
+
